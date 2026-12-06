@@ -1,0 +1,33 @@
+# Intermediate build files
+/bin/
+
+# # keep these so non-technical users can access PDF
+# # Generated books
+# /build/
+
+# LaTeX / latexmk intermediates
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.ilg
+*.ind
+*.idx
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+
+# Scribus and editor backups
+*.sla~
+*.sla.autosave
+*~
+.*.swp
+
+# OS/editor clutter
+.DS_Store
